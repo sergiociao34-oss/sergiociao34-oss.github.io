@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "it.noitre.casa",
+    "sha256_cert_fingerprints": [
+      "D3:17:4B:DE:CB:83:83:94:14:5F:C8:96:C6:BC:89:E3:41:4B:AD:3E:FF:55:6E:9A:0B:DA:F7:C4:6D:FD:58:BD"
+    ]
+  }
+}]
